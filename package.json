@@ -1,0 +1,13 @@
+{
+  "name": "guilt-free-plate",
+  "version": "1.0.0",
+  "description": "An emotionally intelligent food logger",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node tests/sentiment.test.js && node tests/nutrition.test.js"
+ },
+  "author": "",
+  "license": "ISC"
+}
